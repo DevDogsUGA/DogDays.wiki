@@ -1,4 +1,4 @@
-# How do I contribute?
+# How do I contribute? **TODO**
 1. **Choose** a team where you want to contribute!
 2. **Let** the lead of the team know that you want to contribute.
 3. **Discuss** with the lead what issue you can work on.
