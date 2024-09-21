@@ -1,3 +1,5 @@
+<img alt="2024" src="https://img.shields.io/badge/Project_Year-2024--2025-blue"/>
+
 Hey **DevDogs**! For our 2024-2025 year project, we will be building a full-stack web application **Optimal Schedule Builder**! The **Optimal Schedule Builder** is a powerful web application designed to help UGA students create the most optimal course schedule for each semester, taking into account student's individual preferences and external factors. The individual preferences may be earliest class time, latest class time, and major/minor/certificate. The external factors we plan to include are distance between the classes and the professor/course rating from RateMyProfessor.
 
 # Features
@@ -10,8 +12,17 @@ These are some of the features we plan to integrate into our application!
 - **User-Friendly Interface**: Easily navigate the application and generate your ideal schedule with a few clicks.
 
 # Tech Stacks
+<p align="left">
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img alt="Next" src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+<img alt="Spring" src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
 - **Frontend:** Next.js, React.js, Tailwind CSS
-- **Backend:** Java, Spring Framework
+- **Backend:** Java, Spring Framework (Spring Boot)
 - **Database:** MySQL
 
 # Contribute!
