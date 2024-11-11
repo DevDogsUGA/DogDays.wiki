@@ -11,7 +11,7 @@ These are some of the features we plan to integrate into our application!
 - **Real-Time Updates**: Stay informed about course availability and any changes in your schedule.
 - **User-Friendly Interface**: Easily navigate the application and generate your ideal schedule with a few clicks.
 
-# Tech Stacks
+# Tech Stack
 <p align="left">
 <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 <img alt="Next" src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
