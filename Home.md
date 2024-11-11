@@ -27,14 +27,3 @@ These are some of the features we plan to integrate into our application!
 
 # Contribute!
 To get started, read up on our [**Rules and Guidelines**](https://github.com/DevDogs-UGA/Optimal-Schedule-Builder/wiki/Rules-and-Guidelines) to find out how to contribute!
-
-# Team Information
-| Team | Lead | Discord |
-| --- | --- | --- |
-| **UI/UX** | Christine Le | _yeetmaster21_ |
-| **Frontend** | Divesh Gupta | _legendile7_ |
-| **Backend Engine** | JP Park | _grasscode_ |
-| **Webscraping** | Jeffrey Li | _natalie.portman_ |
-| **Algorithm** | Aahil Lakhani | _aahillxk_ |
-| **API** | Ignas Panavas | _.doubletake_ |
-| **Database** | Cooper Bocko | _cooperbok_ |
